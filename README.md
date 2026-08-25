@@ -6,19 +6,6 @@ The project contains a React/Vite frontend and a FastAPI/Python backend. The bac
 
 ---
 
-## Live Deployment
-
-| Service | URL |
-|---|---|
-| **Frontend** | https://mailguardai-frontend.onrender.com |
-| **Backend API** | https://email-spam-detection-oyhu.onrender.com |
-| **Backend Health Check** | https://email-spam-detection-oyhu.onrender.com/health |
-| **API Documentation (Swagger)** | https://email-spam-detection-oyhu.onrender.com/docs |
-
-> The frontend is configured to communicate with the deployed backend at `https://email-spam-detection-oyhu.onrender.com/api`.
-
----
-
 ## Project Overview
 
 MailGuard AI analyzes an email using multiple signals:
