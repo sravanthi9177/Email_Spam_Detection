@@ -202,17 +202,17 @@ backend/dataset/emails.csv
 
 Dataset characteristics:
 
-- **5,000 email records**
+- **5,949 email records**
 - Columns: `sender`, `subject`, `body`, `category`, `label`
 - `label = 0` → Ham / Legitimate
 - `label = 1` → Spam / Threat
-- 2,478 Ham records
-- 2,522 Spam/Threat records
+- 3011 Ham records
+- 2,938 Spam/Threat records
 
 The training script performs an 80/20 stratified train/test split:
 
-- Training: 4,000 records
-- Test: 1,000 records
+- Training: 4,759 records
+- Test: 1,190 records
 
 ---
 
